@@ -15,5 +15,6 @@ There are a few modes, you can select them by clicking the appropriate button:
 
 Once you've annotated the panorama, click the save button to save your changes.
 
-
+## Adding/editing species
+You can also edit the name for a particular species, or add another species, see http://aflores.ucsd.edu:4567/species.html
 
