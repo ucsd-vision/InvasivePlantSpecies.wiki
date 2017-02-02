@@ -19,3 +19,29 @@ On the Java side, I had to implement a ResultSetHandler since the data returned 
 The html and Main.java modifications were fairly straight forward.
 
 ***
+### 2/2/2017
+#### Issue #6 bugfix, Discovered Issue #8, Git Problem
+Fixed issue #6, fairly simple, just added a button to the editPanorama.html file and a method to handle the button being pushed.
+However, during testing I ran into issue #8, if you scroll far enough to the left, bounding boxes cannot be added.  Once you release the mouse button to add the bounding box, the outline disappears, and the bounding box will not be added.
+Unrelated side note, I now have an issue with git...
+In Intellij, I cannot commit, in a command line I can commit, but with the following warning
+
+>  Committer: David Flores <David Flores>
+> Your name and email address were configured automatically based
+> on your username and hostname. Please check that they are accurate.
+> You can suppress this message by setting them explicitly. Run the
+> following command and follow the instructions in your editor to edit
+> your configuration file:
+
+>     git config --global --edit
+
+> After doing this, you may fix the identity used for this commit with:
+
+>     git commit --amend --reset-author
+
+Running the command above gives me
+> $ git config --global --edit
+> fatal: Could not switch to 'C:/Users/David/Desktop/FTC Projects/Velocity-Vortex-Season-Code/%HOMEDRIVE%%HOMEPATH%/': No such file or directory
+I am unsure what is wrong, but I will investigate later.
+
+***
