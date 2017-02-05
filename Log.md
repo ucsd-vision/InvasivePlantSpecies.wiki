@@ -1,5 +1,7 @@
 # David's log...
+***
 
+## Week 1
 ***
 ### 1/29/2017
 #### Issue #4 revision
@@ -9,7 +11,8 @@ Added a method to the Model for getting panoramas by species id in the associate
 Ran into issues with running multiple instances of the project, need to remember to *stop* the current instance *before* starting a new instance.
 Also discussed adding random data to the end of the ajax data request to ensure the response was not returned from a cache.  
 The code wasn't working, then I closed all the IDEs and restarted one, and then it worked ... probably related to the multiple instances and/or cache responses. 
-
+***
+## Week 2
 ***
 ### 1/31/2017
 #### Issue #3 bugfix
@@ -44,4 +47,11 @@ Running the command above gives me
 > fatal: Could not switch to 'C:/Users/David/Desktop/FTC Projects/Velocity-Vortex-Season-Code/%HOMEDRIVE%%HOMEPATH%/': No such file or directory
 I am unsure what is wrong, but I will investigate later.
 
+***
+### 2/4/2017
+#### Issue #6 second bugfix, Git issue disappeared, Issue #5 initial work
+The issue with Git has disappeared... I am unsure what happened, could be something was broken and fixed after the computer restarted...
+Issue #6 has been refixed, the pop up no longer appears. 
+Rereading editPanoramas.html to get a feeling for what needs to happen for #5, resizing bounding boxes.  
+Starting work on #5 by creating a method to update the bounding box.  
 ***
