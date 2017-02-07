@@ -75,3 +75,4 @@ After I obtained the api key, I copied and pasted the google example into the pa
 ### 2/7/2017
 #### Issue #7
 Now that the points are added to the map, it is time to move on to more advanced map stuff, like marker clustering, see https://developers.google.com/maps/documentation/javascript/marker-clustering.  
+Clustering is done, what else do we do now... Time to read through the google api.
