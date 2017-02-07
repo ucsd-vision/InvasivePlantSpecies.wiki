@@ -54,4 +54,18 @@ The issue with Git has disappeared... I am unsure what happened, could be someth
 Issue #6 has been refixed, the pop up no longer appears. 
 Rereading editPanoramas.html to get a feeling for what needs to happen for #5, resizing bounding boxes.  
 Starting work on #5 by creating a method to update the bounding box.  
+
 ***
+### 2/5/2017
+#### Code Review
+Did a short review of the editPanorama page to clean up the script a bit...
+Talked about the path forward for issue #5 for a little bit.
+
+***
+## Week 3
+***
+### 2/6/2017
+#### Issue #7
+Changing gears from #6 to #7, adding a page with a map of all the panoramas, while editPanorama is being cleaned up.  
+Created a new git branch for #7, GoogleMap.  In the branch, added a page for the map, and added a link to the page from the index.  
+Currently, I am going over the google api at https://developers.google.com/maps/documentation/javascript/adding-a-google-map, and will need to get a api key to work on the project.  
