@@ -69,3 +69,9 @@ Talked about the path forward for issue #5 for a little bit.
 Changing gears from #6 to #7, adding a page with a map of all the panoramas, while editPanorama is being cleaned up.  
 Created a new git branch for #7, GoogleMap.  In the branch, added a page for the map, and added a link to the page from the index.  
 Currently, I am going over the google api at https://developers.google.com/maps/documentation/javascript/adding-a-google-map, and will need to get a api key to work on the project.  
+After I obtained the api key, I copied and pasted the google example into the panorama page.  Then, used ajax to get the panoramas, and iterated over them to add them to the map.  
+
+***
+### 2/7/2017
+#### Issue #7
+Now that the points are added to the map, it is time to move on to more advanced map stuff, like marker clustering, see https://developers.google.com/maps/documentation/javascript/marker-clustering.  
