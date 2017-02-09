@@ -80,3 +80,10 @@ Clustering is done, what else do we do now... Time to read through the Google Ma
 Info Windows! Need to create info windows for the markers: https://developers.google.com/maps/documentation/javascript/infowindows.
 The markers have a click event, and by attaching a listener to that event, I can open a info window when the marker is clicked.  
 I probably want to put in the same content as a row of the table in panoramas.html into the info window.
+
+***
+### 2/8/2017
+#### Issue #7 continued...
+Using almost exactly the same code to fill in the panorama info windows with data.  With a little massaging, the info window now displays a table with the data for the panorama.  
+In order to change the icon color, I had to go digging.  There is no way to change the color of the default given marker image, but google provides images which are basically the default marker in different colors (http://stackoverflow.com/questions/11064081/javascript-change-google-map-marker-color).
+So the map itself is pretty much finished, but the surrounding pages need to be changed.  There is already a link in the index to go to the map, but when one goes to edit a panorama through the map, they should be returned to the map when they are finished, probably with the map roughly in the same position.  
