@@ -92,3 +92,6 @@ Later...
 Running the code on a different machine sometimes fails, with errors on the marker clusterer code, thought source of problem is that the code loads the google api, before the markerclusterer finishes loading, so the code throws an exception.  Moved the script to where the google example has it, and it works so far...
 
 ***
+### 2/9/2017
+#### Blog posts
+Today I focused on blog posts, at http://invasiveplantspeciesblog.blogspot.com/.  Made the blog and then made the blog posts for weeks 1 and 2.  They may need revision, but they are done.  
