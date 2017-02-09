@@ -86,6 +86,6 @@ I probably want to put in the same content as a row of the table in panoramas.ht
 #### Issue #7 continued...
 Using almost exactly the same code to fill in the panorama info windows with data.  With a little massaging, the info window now displays a table with the data for the panorama.  
 In order to change the icon color, I had to go digging.  There is no way to change the color of the default given marker image, but google provides images which are basically the default marker in different colors (http://stackoverflow.com/questions/11064081/javascript-change-google-map-marker-color).
-So the map itself is pretty much finished, but the surrounding pages need to be changed.  There is already a link in the index to go to the map, but when one goes to edit a panorama through the map, they should be returned to the map when they are finished, probably with the map roughly in the same position.  
+So the map itself is pretty much finished, but the surrounding pages need to be changed.  There is already a link in the index to go to the map, but when one goes to edit a panorama through the map, they should be returned to the map when they are finished, probably with the map roughly in the same position, or centered on the panorama modified.  
 
 ***
