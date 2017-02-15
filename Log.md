@@ -97,3 +97,14 @@ Running the code on a different machine sometimes fails, with errors on the mark
 Today I focused on blog posts, at http://invasiveplantspeciesblog.blogspot.com/.  Made the blog and then made the blog posts for weeks 1 and 2.  They may need revision, but they are done.  
 Also added to the map branch, it now has a status text area at the bottom of the map, and the ability to right click on the map to add a new panorama, much in same fashion as in the panoramas page.  The code to create the panorama is copied and pasted from the panoramas page, modified to fit in the panoramaMap page.  
 The google api allowed me to figure out the what event to use, and then I did some digging using the console to figure out how to extract the coordinates of the right click location.  
+
+***
+## Week 4
+***
+### 2/14/2017
+#### video lecture
+Not much today...
+Mainly watch the first lecture from the series.  An overview of what the course is, and a history of computer vision.
+Also determined that the map sorting code does not work and reverted back to the previous version of the code.
+
+***
