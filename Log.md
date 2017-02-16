@@ -108,3 +108,6 @@ Mainly watch the first lecture from the series.  An overview of what the course 
 Also determined that the map sorting code does not work and reverted back to the previous version of the code.
 
 ***
+### 2/15-16/2017
+#### Blogging
+Wrote the blog post on the 15th, then using git checkout, went back and took pictures of the map at various stages of development.  
