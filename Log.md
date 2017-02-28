@@ -110,4 +110,14 @@ Also determined that the map sorting code does not work and reverted back to the
 ***
 ### 2/15-16/2017
 #### Blogging
-Wrote the blog post on the 15th, then using git checkout, went back and took pictures of the map at various stages of development.  
+Wrote the blog post on the 15th, then using git checkout, went back and took pictures of the map at various stages of development. 
+
+*** 
+## Week 5
+### Forgot to log...
+
+***
+## Week 6
+### 2/28/2017
+#### Blogging
+Wrote the blog post for weeks 4 and 5.  Week 4 was short, week 5 didn't have a log.  However for week 5 I was able to add some pictures.  
