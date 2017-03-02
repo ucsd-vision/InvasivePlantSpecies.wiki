@@ -132,3 +132,5 @@ Reading through the CS site's numpy tutorial.
 #### Issues #11, #13
 Implemented the change in #11, adding the ability to change all bounding boxes for a panorama at once.  Basically, added a div element for the button to execute the change and dropdown box for which species to change to in editPanorama.html.  This revealed issue #13, manifested as some bounding boxes not changing their specie when the button to change species was pressed.
 The main cause of #13 was that the assignment of a bounding box id was based on the current number of bounding boxes, which works fine as long as no bounding boxes are deleted.  Once a bounding box is deleted, the id is decremented, allowing two bounding boxes to have the same id.  To fix this, a counter variable was used for the next id, and was incremented each time a bounding box was added.  
+
+***
