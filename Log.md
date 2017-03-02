@@ -121,3 +121,8 @@ Wrote the blog post on the 15th, then using git checkout, went back and took pic
 ### 2/28/2017
 #### Blogging
 Wrote the blog post for weeks 4 and 5.  Week 4 was short, week 5 didn't have a log.  However for week 5 I was able to add some pictures.  
+
+***
+### 2/28-3/1/2017
+#### Numpy tutorial
+Reading through the CS site's numpy tutorial.  
