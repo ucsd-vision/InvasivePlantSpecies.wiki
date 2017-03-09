@@ -140,3 +140,6 @@ The main cause of #13 was that the assignment of a bounding box id was based on 
 #### Revisiting Issue #11
 The issue has been expanded to keep track of the last panorama's species and make the next panorama the same species.
 I will need a variable to keep track of the last species, probably updating it every time a species is changed.  
+#### Course homework: knn classifier
+Worked on the homework for the video lecture series I am watching.  The homework was for a k nearest neighbor algorithm.  Of course the homework is in python, so for this project I have 'learned' javascript, sql, and python.  It specifically used the Numpy library, so I also had to learn how to work with numpy.  The homework covered creating a knn class, and had me create multiple versions of a method to calculate distances, each becoming more efficient, by using less loops.  That was the hard part, as I then had to work with broadcasting, another fun part of numpy.  Also created a method which assigns a label to each point in a test data set, using the distance methods from before.  
+I did not get to the cross validation section, will cover that tomorrow.  
