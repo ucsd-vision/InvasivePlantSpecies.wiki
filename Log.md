@@ -134,3 +134,9 @@ Implemented the change in #11, adding the ability to change all bounding boxes f
 The main cause of #13 was that the assignment of a bounding box id was based on the current number of bounding boxes, which works fine as long as no bounding boxes are deleted.  Once a bounding box is deleted, the id is decremented, allowing two bounding boxes to have the same id.  To fix this, a counter variable was used for the next id, and was incremented each time a bounding box was added.  
 
 ***
+## Week 7
+***
+### 3/8/2017
+#### Revisiting Issue #11
+The issue has been expanded to keep track of the last panorama's species and make the next panorama the same species.
+I will need a variable to keep track of the last species, probably updating it every time a species is changed.  
