@@ -150,3 +150,4 @@ For some reason, running the one loop version for calculating distances is twice
 #### Course homework: knn classifier, continued
 Working on figuring out why the two loop version is taking so long.  Found another solution, and I am comparing the results, changing things to make the solutions match, to see if that shortens the run time.  So far, the results are similar to what they were before... not sure why, the solutions are the same now.  
 In any case, the no loop version is under a second, so I will use that where distances are needed.  Moving on to cross validation!
+Worked my way through cross validation, and in the end, discovered a bug in my previous code, having to do with the shape of an array.  
