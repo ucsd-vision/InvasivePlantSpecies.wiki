@@ -143,3 +143,10 @@ I will need a variable to keep track of the last species, probably updating it e
 #### Course homework: knn classifier
 Worked on the homework for the video lecture series I am watching.  The homework was for a k nearest neighbor algorithm.  Of course the homework is in python, so for this project I have 'learned' javascript, sql, and python.  It specifically used the Numpy library, so I also had to learn how to work with numpy.  The homework covered creating a knn class, and had me create multiple versions of a method to calculate distances, each becoming more efficient, by using less loops.  That was the hard part, as I then had to work with broadcasting, another fun part of numpy.  Also created a method which assigns a label to each point in a test data set, using the distance methods from before.  
 I did not get to the cross validation section, will cover that tomorrow.  
+For some reason, running the one loop version for calculating distances is twice as long as the two loop version.  Will also debug that tomorrow.  
+
+***
+### 3/8/2017
+#### Course homework: knn classifier, continued
+Working on figuring out why the two loop version is taking so long.  Found another solution, and I am comparing the results, changing things to make the solutions match, to see if that shortens the run time.  So far, the results are similar to what they were before... not sure why, the solutions are the same now.  
+In any case, the no loop version is under a second, so I will use that where distances are needed.  Moving on to cross validation!
