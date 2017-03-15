@@ -151,3 +151,16 @@ For some reason, running the one loop version for calculating distances is twice
 Working on figuring out why the two loop version is taking so long.  Found another solution, and I am comparing the results, changing things to make the solutions match, to see if that shortens the run time.  So far, the results are similar to what they were before... not sure why, the solutions are the same now.  
 In any case, the no loop version is under a second, so I will use that where distances are needed.  Moving on to cross validation!
 Worked my way through cross validation, and in the end, discovered a bug in my previous code, having to do with the shape of an array.  
+
+***
+## Week 8
+***
+### 3/13/2017
+#### Course homework: SVM classifier
+Worked on implementing an svm classifier.  Specifically the gradient using loops.  Once I got that working, I moved on to making the implementation of the loss function vectorized.  To help me with my thinking, I opened my knn file where I go from naïve to single loop to full vectorized, and started out by removing the inner most loop.  From there removed the second loop to make it fully vectorized.  
+
+***
+### 3/14/2017 
+#### π day! (and course homework: svm classifier, continued)
+Now that the loss function is vectorized, I can do the same thing for the gradient... 
+Same process, removing the loops one at a time.  This one was a little harder, but still made it through.
