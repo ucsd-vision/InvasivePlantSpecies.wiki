@@ -157,10 +157,16 @@ Worked my way through cross validation, and in the end, discovered a bug in my p
 ***
 ### 3/13/2017
 #### Course homework: SVM classifier
-Worked on implementing an svm classifier.  Specifically the gradient using loops.  Once I got that working, I moved on to making the implementation of the loss function vectorized.  To help me with my thinking, I opened my knn file where I go from naïve to single loop to full vectorized, and started out by removing the inner most loop.  From there removed the second loop to make it fully vectorized.  
+Worked on implementing an svm classifier.  Specifically the gradient using loops.  Once I got that working, I moved on to making the implementation of the loss function vectorized.  To help me with my thinking, I opened my knn file where I go from naïve to single loop to full vectorized, and started out by removing the inner most loop.  From there removed the second loop to make it fully vectorized.  To make this work, I had to use the arange method of numpy to access the data I needed from an array.  
 
 ***
 ### 3/14/2017 
 #### π day! (and course homework: svm classifier, continued)
 Now that the loss function is vectorized, I can do the same thing for the gradient... 
 Same process, removing the loops one at a time.  This one was a little harder, but still made it through.
+
+***
+### 3/15/2017
+#### Course Homework: SVM Classifier, continued
+Last step, stochastic gradient descent.  Started with implementing the method which performs the descent, using the passed in arguments. Very straight forward, I needed to write the code that created a batch for the gradient on that run, and that implemented the weight update.  Then, worked through the process of choosing hyper parameters (regularization strength, learning rate).  I can see why the process takes so long to train neural networks, this takes minutes to train.  
+
