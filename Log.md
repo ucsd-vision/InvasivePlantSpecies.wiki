@@ -176,3 +176,9 @@ Last step, stochastic gradient descent.  Started with implementing the method wh
 ### 3/21/2017
 #### git cpr
 Git decided to roll over and die.  To be precise, the repository history disappeared.  git status showed 'initial commit', git log did not work, said something about things not initialized, git push also did not work said the remote had been deleted.  Like the contents of the .git folder were reset to an initial state.  To resolve this, cloned a new repository, then copied the .git folder over to the existing project.  
+#### Backlog: issues #15, #17, and #20
+For the zero dimension bounding box, created a minimum bounding box size, which is checked when a new panorama is added.  Probably want to make the tool not change to select or pan mode, but remain in draw bounding box mode.
+For the deleting issue, changed the delete code.  Now when it first removes the bounding box control area, using the id stored in the bounding box element, then removes the bounding box element from the list of bounding boxes.  
+For the delete button for each panorama, added a button upon bounding box creation, which calls a method that sets the selected bounding box index to itself, by searching through the list of bounding boxes, then calls the delete bounding box method.  
+
+***
