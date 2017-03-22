@@ -170,3 +170,9 @@ Same process, removing the loops one at a time.  This one was a little harder, b
 #### Course Homework: SVM Classifier, continued
 Last step, stochastic gradient descent.  Started with implementing the method which performs the descent, using the passed in arguments. Very straight forward, I needed to write the code that created a batch for the gradient on that run, and that implemented the weight update.  Then, worked through the process of choosing hyper parameters (regularization strength, learning rate).  I can see why the process takes so long to train neural networks, this takes minutes to train.  
 
+***
+## Week 9
+***
+### 3/21/2017
+#### git cpr
+Git decided to roll over and die.  To be precise, the repository history disappeared.  git status showed 'initial commit', git log did not work, said something about things not initialized, git push also did not work said the remote had been deleted.  Like the contents of the .git folder were reset to an initial state.  To resolve this, cloned a new repository, then copied the .git folder over to the existing project.  
