@@ -182,3 +182,8 @@ For the deleting issue, changed the delete code.  Now when it first removes the 
 For the delete button for each panorama, added a button upon bounding box creation, which calls a method that sets the selected bounding box index to itself, by searching through the list of bounding boxes, then calls the delete bounding box method.  
 
 ***
+### 3/22/2017
+#### Blog week 7, 8
+Wrote the blog for week 7.  Also started on the log for week 8.
+
+***
