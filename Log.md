@@ -187,3 +187,7 @@ For the delete button for each panorama, added a button upon bounding box creati
 Wrote the blog for week 7.  Also started on the log for week 8.
 
 ***
+### 3/29/2017
+#### Softmax homework
+Today worked through the Softmax homework.  Mostly straight forward, and short.  I had to do some of the same things as in the SVM homework, but some of things were done in that homework.  I got through the whole homework, but ran into some issues with numerical instability or something.  This may need more debugging tomorrow.  
+Vectorizing code was also easier this time around.  
