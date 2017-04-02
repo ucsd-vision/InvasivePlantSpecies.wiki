@@ -198,5 +198,5 @@ Vectorizing code was also easier this time around.
 Completed the softmax homework.  Found that the regularization strength size might have been causing the issues from before.  Also, found that the visualized weights were odd for the first run through of cross validation.  Not sure why, but after tinkering with the batch size, the weight visualization fixed itself.  I was able to get approx. .38 as my highest test set accuracy rate.  
 
 ***
-## Week 9
+## Week 10
 ***
