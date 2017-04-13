@@ -200,3 +200,6 @@ Completed the softmax homework.  Found that the regularization strength size mig
 ***
 ## Week 10
 ***
+###4/11-12/2017
+#### Starting 2-layer neural net
+Began work on the 2-layer neural network homework assignment.  Should be interesting.  Contrary to the previous homework's the biases are a separate vector.  When calculating the scores, I need to remember to use the activation function as well.  
